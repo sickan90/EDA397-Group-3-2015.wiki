@@ -1,0 +1,1 @@
+The android code style: https://source.android.com/source/code-style.html
